@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "name": "Community Hub",
+      "owner": "Mona",
+      "status": "On track",
+      "recentActivity": "Contributor onboarding guide reviewed this week",
+      "priority": "High",
+      "summary": "Make it easier for new contributors to find documentation, starter tasks, and the people who can help."
+    },
+    {
+      "name": "Pulse Analytics",
+      "owner": "Jordan Lee",
+      "status": "In progress",
+      "recentActivity": "Usage dashboard prototype shared on Tuesday",
+      "priority": "Medium",
+      "summary": "Bring project health signals together so teams can spot trends and make informed decisions."
+    },
+    {
+      "name": "Accessibility Refresh",
+      "owner": "Sam Rivera",
+      "status": "Needs attention",
+      "recentActivity": "Keyboard navigation audit found a few follow-ups",
+      "priority": "High",
+      "summary": "Improve accessible navigation and content across the team's contributor-facing tools."
+    }
+  ]
+}
